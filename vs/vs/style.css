@@ -15,7 +15,7 @@ body{
 }
 
 .tag{
-    color:#888;
+    color:aqua;
     font-size:13px;
     margin:0;
 }
@@ -30,7 +30,7 @@ button{
     padding:10px 20px;
     border:none;
     border: radius 999px;
-    background:#888;
+    background:#e52e71;
     color:#ff8a00;
     font:inherit;
     cursor:inherit;

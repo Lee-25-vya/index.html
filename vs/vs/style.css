@@ -30,8 +30,62 @@ button{
     padding:10px 20px;
     border:none;
     border: radius 999px;
-    background:#e52e71;
+    background:#e52e71
     color:#ff8a00;
     font:inherit;
     cursor:inherit;
+
+button:hover{
+    background:#ff8a00;
+    color:#e52e71;
+}
+.titles{
+    display:grid;
+    gap:16px;
+    width:100%;
+    max-width:900px;
+    grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+}
+.title{
+    display:block;
+    text-align:left;
+    margin:0;
+    padding:16px;
+    border-radius:16px;
+    background:rgba(255,255,255,0.35);
+    color:inherit;
+}
+.title:hover, .title.active{
+    background:rgba(255,255,255,0.6);
+}
+.title small{
+    display:block;
+    font-family:monospace;
+}
+.title strong{
+    display:block;
+    font-size:1.2rem;
+    margin-top:6px 0;
+}
+.info{
+    min-height:3 rem;
+    font-weight:600;
+}
+.pager{
+    display:flex;
+    justify-content:space-between;
+    gap:1rem;
+    width:100%;
+    max-width:900px;
+}
+form{display:flex; flex-direction:column; gap:8px; width:100%;}
+input,select{font:inherit; padding:10px; border:none; border-radius:6px;}
+
+#menu{display:none;}
+@media(max-width:600px){
+    #menu{display:block; margin:0;}
+    nav{display:none;width:100%;}
+    nav.open{display:flex; flex-direction:column;}
+    nav.a{margin:8px 0 0;}
+    .card{padding:20px;}
 }
